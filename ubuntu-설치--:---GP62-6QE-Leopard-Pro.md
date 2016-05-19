@@ -14,6 +14,11 @@
 * http://software.techforums.space/software/msi-gp62-2qe-leopard-pro--unable-to-install-any-ubuntulinux-distribution-at-all-1067cdf9.html
 
 
+* http://www.ubuntumaniac.com/2014/11/how-to-create-bootable-usb-for-ubuntu.html
+* http://programmingsummaries.tistory.com/389
+
+
+
 
 
 
